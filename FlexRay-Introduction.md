@@ -61,7 +61,7 @@ Drive assist camera or MPC5748G board should be this type of node.
  
 FlexRay connection test on car
 ------
-- The MPC5748G board must join into cluster on car before sending and receiving frames, the cluster parameters on board must be the same as other nodes on car.
+- The MPC5748G board must join into cluster on car before sending and receiving frames, to ensure stable communication, the cluster parameters on board must be the same as other nodes on car.
 - Without knowing all parameters of the car, we have to configure the board using different sets of cluster parameters and try integrating into the FlexRay cluster on car, steps below:
     1. Open flexray_tool, Click "Join into FlexRay Network" button, edit configuration parameters. 
     2. Shutdown the car.
