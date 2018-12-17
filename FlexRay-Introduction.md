@@ -74,7 +74,7 @@ FlexRay connection test on car
     8. Check the POC status and sync frame table on flexray_tool GUI
         - If the parameters is incorrect, the board will not be able to receive any sync frame, POC status will be in startup for ever.
         - If the paramaters is almost correct, POC status will enter into normal active.
-            - If the deviation property of syn frame is big, timing parameters need a correction
+            - If the deviation property of sync frame is big, timing parameters need a correction
 
 Make connection tests safer
 ------
