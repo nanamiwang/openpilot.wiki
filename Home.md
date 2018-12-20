@@ -1,1 +1,1 @@
-Welcome to the openpilot wiki!
+Welcome to the FlexRay adapter wiki!
