@@ -26,5 +26,7 @@
 ![](https://i.ibb.co/qBcPPKH/buffers-used.png)
 * Stop capture.
 * Disonnect the probe from FlexRay bus.
-* In "Serial Decoder" window, change "Current Buffer" to "All Buffers", so that we can all the captured FlexRay frames.
+* In "Serial Decoder" window,
+  - Change "Current Buffer" to "All Buffers", so that we can see all the captured FlexRay frames.
+  - Click "Filter" button to enable filter, enter "1" into Frame CRC value, so that frames with incorrect CRC can be filtered out.
 * Save the waveform to .pdata file, so that the waveforms can be replayed and shared with others.
