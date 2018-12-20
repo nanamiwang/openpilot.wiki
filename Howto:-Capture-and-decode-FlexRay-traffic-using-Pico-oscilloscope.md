@@ -1,9 +1,9 @@
 * Connect the oscilloscope to PC via USB cable.
 * Launch PicoScope6 software.
 * Add more hardware buffers so that more FlexRay frames can be captured. 
-  - From "Tool" menu, open "Preferences" dialogue, set "Maximium Waveforms" to a big number, for Pico 2204A, the maximium value is 5000.
+  - From "Tool" menu, open "Preferences" dialogue, set "Maximum Waveforms" to a big number, for Pico 2204A, the Maximum value is 5000.
   - ![](https://i.ibb.co/kQxj4Vy/buffer-setting.png)
-* From "View" menu, click "View Properties" button to open the properties window. This will shown the current sample rate on scope. For FlexRay decoding, the sample rate should be at least 50M bps.
+* From "View" menu, click "View Properties" button to open the properties window. This will shown the current sample rate on scope. For FlexRay decoding, the sample rate should be at least 50Mbps. If it shows another value then you need to know that you can't change the sample rate in this view. It is being influenced by timebase controls (collection time). Don't worry we will get later on that.
 ![](https://i.ibb.co/Lzvnsj0/view-properties.png)
 * Connect the scope to the BP or BM port on FlexRay bus via a high speed probe.
   - Connect the BNC header of the probe to channel A port on the scope.
@@ -16,16 +16,16 @@
   - Click "Create" button, add a FlexRay decoder.
     - Choose Channel A
     - The threshold should be auto detected, if not, set it to 2.0v
-     - Set buad rate t0 10M bps.
+     - Set baud rate to 10Mbps.
   ![](https://i.ibb.co/TKjx2hD/flexray-decode.png)
   - Enable the decoder.
   - The "Serial Decoding" window will be shown at the below of main window.
-* Change "Collection Time" util there are FlexRay frames decoded succesfully in "Serial Decoding" window. For Pico 2204A , collection time has to be set to 10μs/div, the sample rate is 50Mbps.
+* Change "Collection Time" util there are FlexRay frames decoded successfully in "Serial Decoding" window. For Pico 2204A , collection time has to be set to 10μs/div, the sample rate is 50Mbps.
 ![](https://i.ibb.co/rtXRnfz/collection-time.png)
 * Wait until there are enough frames have been gathered into the waveform buffers. The current used number of buffer is shown on the toolbar.
 ![](https://i.ibb.co/qBcPPKH/buffers-used.png)
 * Stop capture.
-* Disonnect the probe from FlexRay bus.
+* Disconnect the probe from FlexRay bus.
 * In "Serial Decoder" window,
   - Change "Current Buffer" to "All Buffers", so that we can see all the captured FlexRay frames.
   - Click "Filter" button to enable filter, enter "1" into Frame CRC value, so that frames with incorrect CRC can be filtered out.
