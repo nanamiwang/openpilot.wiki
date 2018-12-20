@@ -9,3 +9,4 @@
 ![](https://i.ibb.co/d5XxWS2/debug-setting.png)
 * Click "Flash" button start flashing, the progress is shown in "Console" page. Sometimes the flashing is slow, just be patient.
 ![](https://i.ibb.co/GCkhWXc/image.png)
+* Your board can be used as a FlexRay adapter now.
