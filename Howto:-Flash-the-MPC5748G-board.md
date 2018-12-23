@@ -1,4 +1,5 @@
 * First on the MPC5748G DEVKIT board itself set the Jumper (J11) to PIN 2-3 and keep this position. You don't have to set it back. Default is 1-2. If you don't set the Jumper to this position you will not be able to flash it. Setting this jumper makes the board boot from OpenSDA interface. (From original manual: Jumper Setting: 2-3: USB powered 5V Supply, through OpenSDA interface).
+  * _Failure message will then be: "Warning: Device is not detected or may be censored. Please check connections or please enter password in GDB server parameters within debug configurations using the flag -uncensoredpassword=n, then restart the debug session._
 * Open flexray_adapter project in S32 Development Studio
 * Set "Release" configuration as active, then build the project.
 ![](https://i.ibb.co/bQLt728/image.png)
