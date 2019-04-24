@@ -1,25 +1,25 @@
-FlexRay parameters decoded from pin3.psdata:
-gNumberOfStaticSlots: 51
-gPayloadLengthStatic: 17
-gdBit 0.1 µs
-pdMicrotick 0.025 µs
+### FlexRay parameters decoded from pin3.psdata:
+ - gNumberOfStaticSlots: 51
+ - gPayloadLengthStatic: 17
+ - gdBit 0.1 µs
+ - pdMicrotick 0.025 µs
 
-Parameters estimated from 20181220-0001 rs pin 3.psdata waveform:
-gdTSSTransmitter: 9
+### Parameters estimated from 20181220-0001 rs pin 3.psdata waveform:
+ - gdTSSTransmitter: 9
 
-Time interval between last static slot and first dynamic slot 52( gdActionPointOffset or gdMinislotActionPointOffset)
+### Time interval between last static slot and first dynamic slot 52( gdActionPointOffset or gdMinislotActionPointOffset)
 9 µs / gdMacrotick
 
-Time interval between last static slot 51 and dynamic slot 54,  and no transmission on slot 52, 53
+### Time interval between last static slot 51 and dynamic slot 54,  and no transmission on slot 52, 53
 27 µs = gdActionPointOffset or gdMinislotActionPointOffset + 2 * gdMinislot
 
-Time interval between dynamic slot 53 and dynamic slot 56,  and no transmission on slot 54, 55
+### Time interval between dynamic slot 53 and dynamic slot 56,  and no transmission on slot 54, 55
 26.8 µs, DTS LOW of slot 53 is 600ns
 
-Time interval between static slots (related to gdActionPointOffset)
+### Time interval between static slots (related to gdActionPointOffset)
 9 µs / gdMacrotick
 
-Length of static slot waveform: 43.2 µs
+### Length of static slot waveform: 43.2 µs
 aFrameLengthStatic 432 gdBit
 
 aFrameLengthStatic(gdBit) = config['gdTSSTransmitter'] + cdFSS + 80 + config['gPayloadLengthStatic'] * 20 + cdFES
