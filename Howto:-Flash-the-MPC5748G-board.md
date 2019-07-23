@@ -15,7 +15,7 @@
 * Your board can be used as a FlexRay adapter now.
 
 ## Flashing using the .elf file
-If you get the already compiled firmware you can directly start flashing your DevKit and the procedure is pretty much the same as for the previous case. 
+If you got the already compiled firmware you can directly start flashing your DevKit and the procedure is pretty much the same as for the previous case. 
 
 _**Remember to set the Jumper (J11) to PIN 2-3**_
 
